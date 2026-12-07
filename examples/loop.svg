@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="445" height="526" viewBox="0 0 445 526" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="13">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polyline points="222.8,98.0 222.8,128.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="222.8,128.0 218.3,118.0 227.3,118.0" fill="#000000" stroke="#000000" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="222.8,166.0 222.8,196.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="222.8,196.0 218.3,186.0 227.3,186.0" fill="#000000" stroke="#000000" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="222.8,238.0 222.8,268.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="222.8,268.0 218.3,258.0 227.3,258.0" fill="#000000" stroke="#000000" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="222.8,306.0 222.8,324.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="round"/>
+<polyline points="222.8,324.0 68.0,324.0 68.0,217.0 98.0,217.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="98.0,217.0 88.0,221.5 88.0,212.5" fill="#000000" stroke="#000000" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="347.6,217.0 377.6,217.0 377.6,345.0 222.8,345.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="round"/>
+<polyline points="222.8,345.0 222.8,375.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="222.8,375.0 218.3,365.0 227.3,365.0" fill="#000000" stroke="#000000" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="222.8,413.0 222.8,443.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="222.8,443.0 218.3,433.0 227.3,433.0" fill="#000000" stroke="#000000" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="253.8,64.0 256.8,64.3 259.6,65.0 262.3,66.3 264.7,68.0 266.8,70.1 268.5,72.5 269.8,75.2 270.5,78.0 270.8,81.0 270.5,84.0 269.8,86.8 268.5,89.5 266.8,91.9 264.7,94.0 262.3,95.7 259.6,97.0 256.8,97.7 253.8,98.0 191.8,98.0 188.8,97.7 186.0,97.0 183.3,95.7 180.9,94.0 178.8,91.9 177.1,89.5 175.8,86.8 175.1,84.0 174.8,81.0 175.1,78.0 175.8,75.2 177.1,72.5 178.8,70.1 180.9,68.0 183.3,66.3 186.0,65.0 188.8,64.3 191.8,64.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="172.8,128.0 272.8,128.0 272.8,166.0 172.8,166.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="118.0,196.0 327.6,196.0 347.6,217.0 327.6,238.0 118.0,238.0 98.0,217.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="145.9,268.0 299.7,268.0 299.7,306.0 145.9,306.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="183.8,375.0 277.8,375.0 261.8,413.0 167.8,413.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="253.8,443.0 256.8,443.3 259.6,444.0 262.3,445.3 264.7,447.0 266.8,449.1 268.5,451.5 269.8,454.2 270.5,457.0 270.8,460.0 270.5,463.0 269.8,465.8 268.5,468.5 266.8,470.9 264.7,473.0 262.3,474.7 259.6,476.0 256.8,476.7 253.8,477.0 191.8,477.0 188.8,476.7 186.0,476.0 183.3,474.7 180.9,473.0 178.8,470.9 177.1,468.5 175.8,465.8 175.1,463.0 174.8,460.0 175.1,457.0 175.8,454.2 177.1,451.5 178.8,449.1 180.9,447.0 183.3,445.3 186.0,444.0 188.8,443.3 191.8,443.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="222.8" y="81.0" text-anchor="middle" dominant-baseline="central" fill="#000">начало</text>
+<text x="222.8" y="147.0" text-anchor="middle" dominant-baseline="central" fill="#000">total = 0</text>
+<text x="222.8" y="217.0" text-anchor="middle" dominant-baseline="central" fill="#000">i = 1, i &lt;= 5, i = i + 1</text>
+<text x="235.8" y="250.0" text-anchor="middle" dominant-baseline="central" fill="#000">+</text>
+<text x="362.6" y="206.0" text-anchor="middle" dominant-baseline="central" fill="#000">-</text>
+<text x="222.8" y="287.0" text-anchor="middle" dominant-baseline="central" fill="#000">total = total + i</text>
+<text x="222.8" y="394.0" text-anchor="middle" dominant-baseline="central" fill="#000">total</text>
+<text x="222.8" y="460.0" text-anchor="middle" dominant-baseline="central" fill="#000">конец</text>
+</svg>

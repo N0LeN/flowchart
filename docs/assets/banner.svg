@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="title desc">
+<title id="title">flowchart — Source code into diagrams</title>
+<desc id="desc">Codex Skill powered by the original Flowchart Studio parser and layout engine. Python, C++, C#. SVG, PNG, PDF.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0d1725"/><stop offset="1" stop-color="#162a3c"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#c0e7f5" stroke-opacity=".055"/></pattern>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#8ed8bf"/></marker>
+</defs>
+<rect width="1280" height="400" rx="20" fill="url(#bg)"/>
+<rect width="1280" height="400" rx="20" fill="url(#grid)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<rect x="64" y="55" width="130" height="28" rx="14" fill="#8ed8bf" fill-opacity=".12" stroke="#8ed8bf" stroke-opacity=".45"/>
+<text x="129" y="74" text-anchor="middle" font-size="12" letter-spacing="2" fill="#a9ead5">CODEX SKILL</text>
+<text x="60" y="183" fill="#f0f6fa" font-size="90" font-weight="700" letter-spacing="-5">flowchart<tspan fill="#8ed8bf">.</tspan></text>
+<text x="65" y="234" fill="#c5d5e3" font-size="24">Source code into diagrams.</text>
+<text x="65" y="270" fill="#91a8bd" font-size="16">Original parser. Original layout. Reusable skill.</text>
+<g font-size="13" fill="#b8ccd9" letter-spacing="1">
+<text x="65" y="340">PYTHON / C++ / C#</text><text x="329" y="340" fill="#8ed8bf">SVG / PNG / PDF</text>
+</g>
+<g transform="translate(800 42)" stroke="#8ed8bf" stroke-width="2" fill="none" stroke-linejoin="round">
+<rect x="101" y="0" width="130" height="44" rx="22" fill="#8ed8bf" fill-opacity=".09"/>
+<path d="M166 44V80" marker-end="url(#arrow)"/>
+<path d="M166 82L242 130L166 178L90 130Z" fill="#8ed8bf" fill-opacity=".09"/>
+<path d="M166 178V218" marker-end="url(#arrow)"/>
+<path d="M242 130H310V238H240" marker-end="url(#arrow)"/>
+<rect x="91" y="220" width="150" height="42" fill="#8ed8bf" fill-opacity=".09"/>
+<path d="M166 262V293" marker-end="url(#arrow)"/>
+<rect x="101" y="295" width="130" height="42" rx="21" fill="#8ed8bf" fill-opacity=".09"/>
+<g fill="#d4f4e9" stroke="none" font-family="monospace" font-size="14" text-anchor="middle">
+<text x="166" y="27">source</text><text x="166" y="135">condition?</text><text x="166" y="246">process</text><text x="166" y="321">diagram</text>
+</g></g></g></svg>
